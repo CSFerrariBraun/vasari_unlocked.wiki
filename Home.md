@@ -1,0 +1,4 @@
+Bienvenu.e au vasari_unlocked wiki!
+
+Ce Wiki s'intéresse particulièrement à l'ouvrage: _Les Vies des meilleurs peintres, sculpteurs et architectes (Le Vite de' più eccellenti architetti, pittori, et scultori italiani, de Cimabue infino a' tempi nostri)_ de Giorgio Vasari. Cet ouvrage est considéré au sein de la discipline d'histoire de l'art, en Occident, comme fondationnel. Cependant, un des aspects clés de ce travail est souvent oublié en faveur des biographies anecdotiques qui occupent ses pages. Si bien les indices apportent les clés de navigation pour tout l'ouvrage, ils renferment aussi une banque de données qui n'a été explorée que d'une façon limitée par à rapport aux textes. J'espère pouvoir faire un passage des indices sur cette plateforme de façon à permettre une accessibilité à l'interrogation.
+

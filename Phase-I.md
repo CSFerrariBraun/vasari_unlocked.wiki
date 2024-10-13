@@ -39,7 +39,7 @@ Leur liste, celle des artistes, est trouvable sur l'article Wikipedia concernant
 
 Les articles individuels des artistes ont des listes dédiés à leurs oeuvres. Néanmoins, cet ouvrage appartient à une époque en particulier, les données sur Wikipedia peuvent être plus actualisés, pour cette raison j'utiliserais la dernière édition de l'ouvrage effectuée en 1565 comme base de comparaison. Les copies employées seront celles de l'Université de Seville en Espagne qui peut être trouvée sous format digital dans la [Biblioteca Virtual del Patrimonio Bibliográfico](https://bvpb.mcu.es/es/consulta/busqueda_referencia.do?campo=idautor&idValor=247153):
 
-Le vite de' più eccellenti pittori, scultori et architettori / Scritte da M. Giorgio Vasari pittore et architetto aretino... Prima, e seconda parte
+[Le vite de' più eccellenti pittori, scultori et architettori / Scritte da M. Giorgio Vasari pittore et architetto aretino... Prima, e seconda parte](https://bvpb.mcu.es/es/consulta/registro.do?id=452383) 
 
 Universidad de Sevilla - Signatura: 1246 - Nº de registro: 1247 - Código de barras: 1111110007274
 

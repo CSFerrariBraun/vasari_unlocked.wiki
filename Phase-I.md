@@ -1,6 +1,6 @@
 La première phase prendra en charge les artistes et leurs oeuvres. Il s'agira donc de deux objets pour lesquels on prendra les propriétés suivantes:
 
-### ## Artistes
+### Artistes
 
 Nom(s)/Prénom(s) - comme répertoriés dans l'indice: Tavola delle vitte de gli artefici
 Date(s) de naissance 

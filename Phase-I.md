@@ -10,6 +10,7 @@ La première phase prendra en charge les artistes et leurs oeuvres. Il s'agira d
 
 ### Oeuvres - deux types
 
+Nº1
 * Description dans l'indice: Tavola de luoghi dove sono l'opere descritte
 * Artiste
 * Nature de l'oeuvre (peinture, sculpture, architecture...)
@@ -17,6 +18,7 @@ La première phase prendra en charge les artistes et leurs oeuvres. Il s'agira d
 * [Si répertorié bâtiment/édifice]
 * Nº de page - Biographie concernée
 
+Nº2
 * Nom/Prénom de la personne représentée: Tavola de ritratti che sono nominati
 * Titre [ex. Arnolfo **architettore**, Arrigo VII- **Re d'Inglaterra**]
 * Artiste

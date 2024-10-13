@@ -2,26 +2,26 @@ La première phase prendra en charge les artistes et leurs oeuvres. Il s'agira d
 
 ### Artistes
 
-Nom(s)/Prénom(s) - comme répertoriés dans l'indice: Tavola delle vitte de gli artefici
-Date(s) de naissance 
-Date(s) de mort
-Nº de pages dans l'ouvrage pour leur biographie
+* Nom(s)/Prénom(s) - comme répertoriés dans l'indice: Tavola delle vitte de gli artefici
+* Date(s) de naissance 
+* Date(s) de mort
+* Nº de pages dans l'ouvrage pour leur biographie
  
 
 ### Oeuvres - deux types
 
-Description dans l'indice: Tavola de luoghi dove sono l'opere descritte
-Artiste
-Nature de l'oeuvre (peinture, sculpture, architecture...)
-Ville/Région
-[Si répertorié bâtiment/édifice]
-Nº de page - Biographie concernée
+* Description dans l'indice: Tavola de luoghi dove sono l'opere descritte
+* Artiste
+* Nature de l'oeuvre (peinture, sculpture, architecture...)
+* Ville/Région
+* [Si répertorié bâtiment/édifice]
+* Nº de page - Biographie concernée
 
-Nom/Prénom de la personne représentée: Tavola de ritratti che sono nominati
-Titre [ex. Arnolfo **architettore**, Arrigo VII- **Re d'Inglaterra**]
-Artiste
-Nature de l'oeuvre (peinture, sculpture, gravure...)
-Nº de page - Biographie concernée
+* Nom/Prénom de la personne représentée: Tavola de ritratti che sono nominati
+* Titre [ex. Arnolfo **architettore**, Arrigo VII- **Re d'Inglaterra**]
+* Artiste
+* Nature de l'oeuvre (peinture, sculpture, gravure...)
+* Nº de page - Biographie concernée
 
 ## Méthodologie d'obtention des objets et des propriétés:
 

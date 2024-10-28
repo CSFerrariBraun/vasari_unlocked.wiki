@@ -132,6 +132,10 @@ Work - Location_Specific
 Pages - Type_Pages
 * Is identifiable as...
 
+------------------------
 
+## Schéma
+
+![Relations-Vasari drawio](https://github.com/user-attachments/assets/ce3781c3-e88c-4dc9-ae2e-57f8d8000757)
 
 

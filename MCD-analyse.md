@@ -135,7 +135,9 @@ Pages - Type_Pages
 ------------------------
 
 ## Schéma
+![Relations-Vasari drawio](https://github.com/user-attachments/assets/ae808e70-7f48-4082-85f5-a08d0498e53b)
 
-![Relations-Vasari drawio](https://github.com/user-attachments/assets/ce3781c3-e88c-4dc9-ae2e-57f8d8000757)
+
+
 
 

@@ -6,7 +6,7 @@ Si bien les indices concentrent les clés de navigation pour tout l'ouvrage, ils
 
 Ci-dessous vous pouvez retrouver la table de matières pour les pages existantes dans le Wiki (celles-ci seront actualisées au cours du projet pour refléter son avancement).
 
-## [MCD Analyse](https://github.com/CSFerrariBraun/vasari_unlocked/wiki/MCD-analyse)
+## [MLD Analyse](https://github.com/CSFerrariBraun/vasari_unlocked/wiki/MCD-analyse)
 
 ## [Structure du projet](https://github.com/CSFerrariBraun/vasari_unlocked/wiki/Structure-du-projet)
 

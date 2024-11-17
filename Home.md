@@ -23,7 +23,7 @@ Dans les pages du Wiki vous pouvez explorer les particularités propres à chaqu
 
 # Original
 ## [MCD Analyse](https://github.com/CSFerrariBraun/vasari_unlocked/wiki/O_MCD-Analyse#tavola-de-luoghi-dove-sono-lopere-descritte)
-## MLD Analyse
+## [MLD Analyse](https://github.com/CSFerrariBraun/vasari_unlocked/wiki/O_MLD-Analyse)
 ## Structure d’intégration de données
 ### Timeline du projet
 ### Phases du projet

@@ -1,4 +1,4 @@
-Le Modèle Conceptuel de Données est, pour ce cas, tiré exclusivement de l’organisation de l’information présente dans les index. Les données qu’on enregistrera et qui serviront comme objets et clés dans notre base seront seulement celles qui retournent dans les indices pour tous les éléments et dans des cas particuliers qui se réfèrent mais sont constants dans leur propre indice (i.e. Tavola de luoghi dove sono l’opere descritte - Localisation spécifique).
+Le Modèle Conceptuel de Données est, pour ce cas, tiré exclusivement de l’organisation de l’information présente dans les indices. Les données que nous enregistrerons et qui serviront comme objets et clés dans notre base seront seulement celles qui retournent dans les indices pour tous les éléments (i.e Section, Pages), et dans des cas particuliers qui se réfèrent mais sont constants dans leur propre indice (i.e. Tavola de luoghi dove sono l’opere descritte - Localisation spécifique).
 
 
 

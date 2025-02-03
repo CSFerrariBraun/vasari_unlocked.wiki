@@ -2,94 +2,126 @@
 Le Modèle Logique de Données (MLD) est l’expression graphique de la structure de la base de données. 
 Elle est le résultat de la confrontation du MCD à l’outil numérique et ses spécificités. 
 
-![Vasari-Original_MLD](https://github.com/user-attachments/assets/1befb5c9-21f4-46d8-9c37-6b8be43218f0)
+![Vasari-Original_MLD](https://github.com/CSFerrariBraun/vasari_unlocked/blob/7b4c5509bbc9a62760a87a444cf3c63dd12557a6/Vasari_Original-Vasari_Original_MLD.drawio.png)
 
 En confrontant à l’outil le MCD on ce rend rapidement à l’évidence que même dans la simplicité perçue d’un ouvrage du XVIème siècle la quantité de structures requises pour exprimer ces données et leurs relations prouvent être complexes.
 
-Le nombre d’objets que nous avons est de  11, desquels 2 sont des éléments de classification soit, spécifique (i.e. Profession) ou général mais au choix définis/limité (i.e. Section). Les objets qu’on pourrait qualifier de principaux sont définis par l’appartenance à l’un des indices:
+Le nombre d’objets que nous avons est de  10, desquels 4 sont des objets principaux et 6 sont des objets de navigation. 
 
-* Indice copioso delle cose più notabili
-* Tavola di Ritratti che sono nominati
-* Tavola delle vite de gli artefici
-* Tavola de luoghi dove sono l’opere descritte
 
-Les objets qui appartiennent à une catégorie de navigation dans l’ouvrage sont:
+1. Indice copioso delle cose piv notabili
+1. Tavola di Ritratti che sono nominati
+1. Tavola delle Vite de gli Artefici
+1. Tavola de Luoghi dove sono l'opere descritte
 
-* Pages
-* Vita
-* Section
+Les objets de navigation sont:
 
-Il y a des objets spécifiques à un ou deux tables/objets:
+1. Artiste_Général
+1. Profession
+1. Localisation_Générale
+1. Localisation_Spécifique
+1. Section
+1. Pages
 
-* Profession (Tavola delle vite de gli artefici)
-* Name_Appellation (Tavola delle vite de gli artefici/Indice copioso delle cose più notabili)
+Les relations entre ces objets peuvent être décrites comme suit:
 
-Tous les objets sont aussi en relation avec “Indice copioso delle cose più notabili”, ils sont tous des objets ou compléments d’objets dans cette table.
+
+Artiste_Général --> Was created by/Was created by in collaboration with (Employé exclusivement dans "Tavola de Luoghi dove sono l'opere descritte")
+
+Profession --> Is known as/is also known as a (Employé dans "Indice copioso delle cose piv notabili" et "Tavola delle Vite de gli Artefici")
+
+Localisation_Générale --> Was located at (Employé pour "Tavola de Luoghi dove sono l'opere descritte")/ Specific Landmark (Employé pour "Localisation_Spécifique")
+
+Localisation_Spécifique --> Was located specifically at (Employé pour "Tavola de Luoghi dove sono l'opere descritte")
+
+Section --> Is part of (Employé dans tous les objets principaux et quelques-uns de objets de navigation comme "Page(s)")
+
+Pages --> Can be found in (Employé dans tous les objets principaux)
+
+Vita --> Cited in (Employé dans tous les objets principaux et quelques-uns de objets de navigation comme "Page(s)")
+
+Ritratti --> Has a portrait cited (Employé dans "Indice copioso delle cose piv notabili" et "Tavola delle Vite de gli Artefici")
+
 
 # Structure du MLD
 
-Les relations, représentés sur le schéma comme des flèches et la présence de clés étrangères (FK), peuvent être décrites comme suit: 
+Les relations, représentées sur le schéma comme des flèches, sont ici représentées par les clés étrangères qui viennent compléter les propriétés des objets, elles peuvent être décrites comme suit: 
 
-![Screenshot 2024-11-17 at 01 08 23](https://github.com/user-attachments/assets/19f981ec-b91b-4bfb-96b1-7d400ebd6aac)
 
-## Indice copioso delle cose più notabili
-* PK (Primary key) - Co
-* Name - FK_R, FK_A, FK_NA, FK_O, FK_LG, FK_LS
-* Pages - FK_P
-* Section - FK_S
-* Vita - FK_V
+## Indice copioso delle cose piv notabili
+
+1. PK_IND
+1. Nom/Name
+1. Description
+1. Profession - FK_P
+1. Ritratti - FK_R
+1. Section - FK_S
+1. Page(s) - FK_PS
+1. Vita - FK_AV
 
 ## Tavola di Ritratti che sono nominati
-* PK_R
-* Name - FK_Co
-* Page - FK_P
-* Section - FK_S
 
-## Tavola delle vite de gli artefici
-* PK_A
-* Name - FK_NA
-* Profession - FK_PR
-* Page - FK_P
-* Section - FK_S
+1. PK_R
+1. Nom/Name
+1. Section - FK_S
+1. Vita - FK_AV
+1. Page(s) - FK_PS
 
-## Tavola de luoghi dove sono l’opere descritte
-* PK_O
-* Description
-* Location_General - FK_LG
-* Location_Specific - FK_LS
-* Page - FK_P
-* Section - FK_S
+## Tavola delle Vite de gli Artefici
 
-## Name_Appellation
-* PK_NA
-* Name (FK_A, FK_Co)
+1. PK_AV
+1. Nom/Name
+1. Profession_1 - FK_P
+1. Profession_2 - FK_P
+1. Profession_3 - FK_P
+1. Ritratti - FK_R
+1. Section - FK_S
+1. Page(s) - FK_PS
+
+## Tavola de Luoghi dove sono l'opere descritte
+
+1. PK_L
+1. Description
+1. Attribution/Artiste_1 - FK_AG
+1. Attribution/Artiste_2 - FK_AG
+1. Localisation_Spécifique - FK_LS
+1. Localisation_Générale - FK_LG
+1. Section - FK_S
+1. Vita - FK_AV
+1. Page(s) - FK_PS
+
+## Artiste_Général
+
+1. PK_AG
+1. Nom/Name
+1. Vita - FK_AV
 
 ## Profession
-* PK_PR
-* Name
 
-## Location_General
-* PK_LG
-* Name
-* Specific - FK_LS
+1. PK_P
+1. Nom/Name
 
-## Location_Specific
-* PK_LS
-* Parent_Location - FK_LG
-* Name
+## Localisation_Générale
 
+1. PK_LG
+1. Nom/Name
 
-## Pages
-* PK_P
-* Page (s)
-* Section - FK_S
-* Vita - FK_V
+Localisation_Spécifique
 
-## Vita
-* PK_V
-* Name
-* Page(s) - FK_P
+1. PK_LS
+1. Nom/Name
+1. Latitude
+1. Longitude
+1. Localisation_Générale - FK_LG
 
-## Section
-* PK_S
-* Name
+Section
+
+PK_S
+1. Nom/Name
+
+Page(s)
+
+1. PK_PS
+1. Pages
+1. Section - FK_S
+1. Vita - FK_AV

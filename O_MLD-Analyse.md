@@ -116,7 +116,7 @@ Localisation_Spécifique
 
 Section
 
-PK_S
+1. PK_S
 1. Nom/Name
 
 Page(s)
@@ -125,3 +125,17 @@ Page(s)
 1. Pages
 1. Section - FK_S
 1. Vita - FK_AV
+
+Pour donner un aperçu de la quantité d'informations qui doivent être introduites sur ce modèle nous pouvons donner le nombre des objets principaux:
+
+
+
+1. Indice copioso delle cose piv notabili = 1457
+1. Tavola di Ritratti che sono nominati = 184
+1. Tavola delle Vite de gli Artefici = 94
+1. Tavola de Luoghi dove sono l'opere descritte = 41 localisations générales, 65 localisations spécifiques, nombre d'oeuvres inconnu pour le moment.
+
+
+La base de données, mise à jour le **3 février**, recense, la totalité des indices 2, 3, et 4 (seulement au niveau de la localisation, il manque encore les latitudes et longitudes pour toutes les LS). Pour tester le fonctionnement de la BD (Base de Données) toutes les données qui appartiennent au profil du peintre Cimabue ont été introduites. Celles-ci seront après remises à leur place au fur et à mesure que la base de données est complétée mais pour l'instant elle feront office de test.
+
+Il y a plusieurs vues dans la base de données mise à disposition et il y a aussi les formats CSV des résultats de ces requêtes. 

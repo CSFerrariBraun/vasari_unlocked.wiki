@@ -14,7 +14,7 @@ Delle vite de' più eccellenti pittori scultori, e archittetori / Scritte da M. 
 
 [Universidad de Sevilla — Signatura: 1720 — No de registro: 1721 — Código de barras: 1111110009643](https://bvpb.mcu.es/es/consulta/registro.do?id=452708)
 
-L'exception à l'usage exclusif de la source primaire ce trouve dans l'indexation des localisations spécifiques qui nécessite de la latitude et la longitude. Les localisations spécifiques ont tendance à être en relation avec des bâtiments qui continuent d'exister aujourd'hui, il est donc possible d'obtenir leurs coordonnées. Ceci permet aussi de mieux apprivoiser les différences géographiques notamment lors de répétition de noms comme "Duomo" ou "Pieve". Pour l'instant nous utiliserons Google Maps pour obtenir rapidement les informations et tester la base de données.
+L'exception à l'usage exclusif de la source primaire ce trouve dans l'indexation des localisations spécifiques qui nécessite de la latitude et la longitude. Les localisations spécifiques ont tendance à être en relation avec des bâtiments qui continuent d'exister aujourd'hui, il est donc possible d'obtenir leurs coordonnées. Ceci permet aussi de mieux apprivoiser les différences géographiques notamment lors de répétition de noms comme "Duomo" ou "Pieve". Pour l'instant nous utiliserons Google Maps pour obtenir rapidement les informations et tester la base de données. La Localisation_Générale a été dispensée de ces propriétés car il faut plus de recherche avec des sources contemporaines à l'ouvrage pour déterminer ces informations. 
 
 Au niveau des objets, leurs propriétés et leurs relations cette base sera très sobre:
 
